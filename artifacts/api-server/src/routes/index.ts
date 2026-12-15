@@ -27,6 +27,7 @@ import convivirRouter from "./convivir";
 import pidcamRouter from "./pidcam";
 import comprasRouter from "./compras";
 import cronogramaSemanalRouter from "./cronograma-semanal";
+import publicStatsRouter from "./public-stats";
 
 const router: IRouter = Router();
 
@@ -58,5 +59,6 @@ router.use(convivirRouter);
 router.use(pidcamRouter);
 router.use(comprasRouter);
 router.use(cronogramaSemanalRouter);
+router.use(publicStatsRouter);
 
 export default router;

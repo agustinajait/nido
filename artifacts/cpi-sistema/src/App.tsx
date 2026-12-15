@@ -27,6 +27,7 @@ import Compras from "@/pages/compras";
 
 import CheckIn from "@/pages/check-in";
 import ChildDocs from "@/pages/child-docs";
+import ReportePublico from "@/pages/reporte-publico";
 
 export const queryClient = new QueryClient({
   defaultOptions: {
@@ -77,6 +78,7 @@ function Router() {
       <Route path="/check-in/:token" component={CheckIn} />
       <Route path="/docs/:token" component={ChildDocs} />
       <Route path="/firma-mercaderia/:token" component={FirmaMercaderia} />
+      <Route path="/reporte-publico" component={ReportePublico} />
       <Route path="/login" component={Login} />
 
       {/* Protected routes — wrapped in Layout */}
